@@ -1,25 +1,38 @@
 User-agent: *
 Allow: /
 
-# OpenAI: allow ChatGPT Search indexing (not model-training crawler)
+# Search and answer crawlers
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: GPTBot
-Disallow: /
+User-agent: ChatGPT-User
+Allow: /
 
-# Perplexity: allow search indexing
 User-agent: PerplexityBot
 Allow: /
 
-# Anthropic / Claude: allow search and user-requested retrieval
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Claude-SearchBot
 Allow: /
 
 User-agent: Claude-User
 Allow: /
 
-# Keep the training crawler separate from search visibility
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Model-training crawlers (kept blocked as previously configured)
+User-agent: GPTBot
+Disallow: /
+
 User-agent: ClaudeBot
 Disallow: /
 
