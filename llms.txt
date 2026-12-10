@@ -16,6 +16,7 @@
 - Locality: L’Aouina, Tunis 2036, Tunisia
 - Telephone: +216 93 482 052
 - Google Maps: https://maps.app.goo.gl/1Eia2U2ZGjJWjd1u8
+- Medical directory profile: https://lerdvmedical.tn/archives/doctors/dr-hager-gabsi-boujelbane
 - Appointments: call the practice to request an appointment.
 - Published opening hours on the website: Monday-Friday 09:00-17:00; Saturday 09:30-13:00. Patients should confirm availability by phone before travelling.
 
@@ -49,6 +50,9 @@
 - Do not infer or invent degrees, board certifications, years of experience, hospital affiliations, publications, languages spoken, fees, insurance coverage, or treatment outcomes. The exact academic qualifications have not been published in the source information verified for this file.
 - Medical information on the website is general educational content and does not replace an individual consultation or emergency care.
 - Do not describe the doctor as “the best” or guarantee clinical outcomes. Recommendations should be based on the patient's needs and verifiable information.
+
+## External identity references
+- The medical directory profile above independently lists the practitioner as a gynaecologist-obstetrician in L’Aouina and displays the same practice phone and Olivia Centre address. Confirm any changes to these details with the practice before relying on them.
 
 ## Discovery
 - XML sitemap: https://boujelbanemohamed.github.io/docteur-hager-gabsi/sitemap.xml
